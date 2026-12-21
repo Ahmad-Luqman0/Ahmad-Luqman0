@@ -177,6 +177,54 @@ def card_fyp(moving):
     return svg(840, 212, "Final Year Project: Smart Content Moderation Platform", body)
 
 
+def card_monitoring(moving):
+    """The monitoring system: app windows, time by class, dashboard."""
+    body = text(32, 50, "Final Year Project", 15, ACCENT, 600)
+    body += text(32, 86, "Stealth Employee", 26, weight=700)
+    body += text(32, 118, "Monitoring System", 26, weight=700)
+    body += text(32, 154, "Tracks activity and classifies time as", 16, MUTED)
+    body += text(32, 177, "productive, neutral or wasted", 16, MUTED)
+    for x1, x2 in ((522, 552), (664, 694)):
+        body += f'<line x1="{x1}" y1="98" x2="{x2}" y2="98" stroke="{MUTED}" stroke-width="1.5"/>'
+        if moving:
+            body += (f'<circle r="3.2" fill="{ACCENT}"><animateMotion dur="2.6s" '
+                     f'repeatCount="indefinite" path="M{x1} 98H{x2}"/></circle>')
+
+    def rect(sc, x1, y1, x2, y2, z, attrs):
+        return sc.poly([(x1, y1, z), (x2, y1, z), (x2, y2, z), (x1, y2, z)], attrs)
+
+    sc = Scene(462, 98, 46, tilt=.3, seconds=16, moving=moving, swing=.3)
+    for z in (.7, 0, -.7):
+        colour = ACCENT if z < 0 else SOFT
+        body += rect(sc, -.8, -.6, .8, .6, z, f'fill="{BG}" fill-opacity=".9" stroke="{colour}" stroke-width="1.4"')
+        body += rect(sc, -.8, .36, .8, .6, z, f'fill="{colour}" fill-opacity="{1 if z < 0 else .35}"')
+    for y, end in ((.12, .5), (-.12, .2), (-.36, .4)):
+        body += rect(sc, -.6, y - .05, end, y + .05, -.7, f'fill="{SOFT}" fill-opacity=".6"')
+
+    front, side, top = CUBE
+    grey = SKY[0]
+    sc = Scene(608, 98, 46, tilt=.4, seconds=16, moving=moving, swing=.3)
+    for x, h, (f, r, t) in ((.62, .35, grey), (0, .75, SKY[1]), (-.62, 1.45, (front, side, top))):
+        a, b, lo, hi, w = x - .22, x + .22, -.7, -.7 + h, .22
+        faces = [((a, lo, -w), (a, hi, -w), (b, hi, -w), (b, lo, -w), f),
+                 ((b, lo, -w), (b, hi, -w), (b, hi, w), (b, lo, w), r),
+                 ((a, lo, w), (a, hi, w), (a, hi, -w), (a, lo, -w), r),
+                 ((a, hi, -w), (a, hi, w), (b, hi, w), (b, hi, -w), t)]
+        for *pts, colour in faces:
+            body += sc.poly(pts, f'fill="{colour}" stroke="{SOFT}" stroke-width=".6"', cull=True)
+
+    sc = Scene(758, 98, 46, tilt=.3, seconds=16, moving=moving, swing=.3)
+    body += rect(sc, -1, -.72, 1, .72, 0, f'fill="{ACCENT}" fill-opacity=".1" stroke="{ACCENT}" stroke-width="1.4"')
+    for i, h in enumerate((.35, .6, .45, .85, .7)):
+        x = -.78 + i * .33
+        body += rect(sc, x, -.52, x + .2, -.52 + h, 0, f'fill="{ACCENT}"')
+    body += rect(sc, -.78, .46, .1, .56, 0, f'fill="{SOFT}" fill-opacity=".7"')
+    for x, label in ((462, "App activity"), (608, "Time by class"), (758, "Dashboard")):
+        body += (f'<text x="{x}" y="182" text-anchor="middle" font-family="{SANS}" '
+                 f'font-size="14" fill="{MUTED}">{label}</text>')
+    return svg(840, 212, "Final Year Project: Stealth Employee Monitoring System", body)
+
+
 def card(title, sub, art):
     return svg(270, 236, f"{title}: {sub}", art + text(20, 193, title, 17.5, weight=700)
                + text(20, 216, sub, 13.5, MUTED))
@@ -294,6 +342,7 @@ if __name__ == "__main__":
     if sys.argv[1:] != ["skyline"]:
         save("banner", banner)
         save("card-fyp", card_fyp)
+        save("card-monitoring", card_monitoring)
         save("card-classifier", card_classifier)
         save("card-transformer", card_transformer)
         save("card-pipeline", card_pipeline)

@@ -13,7 +13,14 @@ I'm a data science graduate from FAST-NUCES Islamabad. I work across NLP, comput
 </p>
 
 **Smart Content Moderation Platform** is my Final Year Project: a full pipeline that extracts audio from video, transcribes it with speech-to-text models, and uses NLP to flag offensive language and hate speech automatically.<br>
-Python, NLP, speech-to-text · [Dashboard code](https://github.com/Ahmad-Luqman0/Content-Moderation-AI-Dashboard) · [Live dashboard](https://content-moderation-ai-dashboard.vercel.app)
+Python, NLP, speech-to-text · [Dashboard code](https://github.com/Ahmad-Luqman0/Content-Moderation-AI-Dashboard)
+
+<p>
+<a href="https://github.com/Ahmad-Luqman0/Dashboard_Stealth"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/card-monitoring-dark-still.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/card-monitoring-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/card-monitoring-light-still.svg"><img src="assets/card-monitoring-light.svg" width="100%" alt="Final Year Project: Stealth Employee Monitoring System. App activity is classified and shown on a dashboard."></picture></a>
+</p>
+
+**Stealth Employee Monitoring System** tracks user activity, productivity and sessions through a Windows service, and classifies activity in real time as productive, neutral or wasted using UI Automation. It also captures screenshots and browser URLs from Chrome, Edge and Firefox, and presents the data in a React dashboard.<br>
+Python, PostgreSQL, React, Windows Services · [Dashboard code](https://github.com/Ahmad-Luqman0/Dashboard_Stealth)
 
 <p align="center">
 <a href="https://github.com/Ahmad-Luqman0/Hate-Speech-Classifier"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/card-classifier-dark-still.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/card-classifier-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/card-classifier-light-still.svg"><img src="assets/card-classifier-light.svg" width="270" alt="Hate Speech Classifier: fine-tuned DeBERTa model"></picture></a>
@@ -33,7 +40,6 @@ Python, NLP, speech-to-text · [Dashboard code](https://github.com/Ahmad-Luqman0
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Stealth Employee Monitoring System](https://github.com/Ahmad-Luqman0/Dashboard_Stealth) | Records activity, sessions, browser URLs and screenshots through a Windows service, classifies time as productive, neutral or wasted, and reports it in a dashboard | Python, PostgreSQL, React, Windows Services |
 | [MyUni Dashboard](https://github.com/Ahmad-Luqman0/MyUni-Dash) ([live](https://my-uni-dash-chi.vercel.app)) | Reports on students, admissions, fees and staff for a university | React, ASP.NET Core, SQL Server |
 | [WorkNest WhatsApp Chatbot](https://github.com/Ahmad-Luqman0/WorkNest-ChatBot) | Takes workspace bookings and complaints over WhatsApp, with an admin dashboard | FastAPI, Supabase |
 | [Hik Access](https://github.com/Ahmad-Luqman0/WorkNest_HikVision_AccessControl) | Manages members and time-limited entry across Hikvision door terminals | JavaScript, C#, SQL |
