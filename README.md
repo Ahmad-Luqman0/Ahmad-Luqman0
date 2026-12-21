@@ -1,81 +1,68 @@
 <p>
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.svg">
-  <img src="assets/banner.svg" width="100%" alt="Ahmad Luqman, data science and AI. BS Data Science, FAST-NUCES Islamabad. A rotating 3D plot shows four clusters: NLP, Vision, MLOps and Apps.">
-</picture>
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-still.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-light-still.svg"><img src="assets/banner-light.svg" width="100%" alt="Ahmad Luqman, data science, machine learning and AI. BS Data Science, FAST-NUCES Islamabad."></picture>
 </p>
 
-I'm a data science graduate from FAST-NUCES Islamabad. I train models, then build the APIs and dashboards that put them to use.
+I'm a data science graduate from FAST-NUCES Islamabad. I work across NLP, computer vision and MLOps, and I build the APIs and dashboards that turn models into usable products.
 
-[LinkedIn](https://linkedin.com/in/ahmad-luqman0) · [ahmadluqman205@gmail.com](mailto:ahmadluqman205@gmail.com) · Islamabad, Pakistan
+[LinkedIn](https://linkedin.com/in/ahmad-luqman0) · [Email](mailto:ahmadluqman205@gmail.com) · Islamabad, Pakistan
 
-## Featured projects
+## Featured work
+
+<p>
+<a href="https://github.com/Ahmad-Luqman0/Content-Moderation-AI-Dashboard"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/card-fyp-dark-still.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/card-fyp-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/card-fyp-light-still.svg"><img src="assets/card-fyp-light.svg" width="100%" alt="Final Year Project: Smart Content Moderation Platform. Video is transcribed, then offensive text is flagged."></picture></a>
+</p>
+
+**Smart Content Moderation Platform** is my Final Year Project: a full pipeline that extracts audio from video, transcribes it with speech-to-text models, and uses NLP to flag offensive language and hate speech automatically.<br>
+Python, NLP, speech-to-text · [Dashboard code](https://github.com/Ahmad-Luqman0/Content-Moderation-AI-Dashboard) · [Live dashboard](https://content-moderation-ai-dashboard.vercel.app)
 
 <p align="center">
-<a href="https://github.com/Ahmad-Luqman0/Hate-Speech-Classifier"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/card-classifier-still.svg"><img src="assets/card-classifier.svg" width="270" alt="Hate Speech Classifier: fine-tuned DeBERTa with a web app"></picture></a>
-<a href="https://github.com/Ahmad-Luqman0/Transformer-based-Review-Understanding-with-RAG--Enhanced-Explanation-Generation"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/card-transformer-still.svg"><img src="assets/card-transformer.svg" width="270" alt="Transformer + RAG: built from scratch in PyTorch"></picture></a>
-<a href="https://github.com/Ahmad-Luqman0/MLOPs-airflow-mlflow-pipeline"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/card-pipeline-still.svg"><img src="assets/card-pipeline.svg" width="270" alt="MLOps Pipeline: Airflow, MLflow, automatic registry"></picture></a>
+<a href="https://github.com/Ahmad-Luqman0/Hate-Speech-Classifier"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/card-classifier-dark-still.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/card-classifier-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/card-classifier-light-still.svg"><img src="assets/card-classifier-light.svg" width="270" alt="Hate Speech Classifier: fine-tuned DeBERTa model"></picture></a>
+<a href="https://github.com/Ahmad-Luqman0/Transformer-based-Review-Understanding-with-RAG--Enhanced-Explanation-Generation"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/card-transformer-dark-still.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/card-transformer-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/card-transformer-light-still.svg"><img src="assets/card-transformer-light.svg" width="270" alt="Transformer + RAG: built from scratch in PyTorch"></picture></a>
+<a href="https://github.com/Ahmad-Luqman0/MLOPs-airflow-mlflow-pipeline"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/card-pipeline-dark-still.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/card-pipeline-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/card-pipeline-light-still.svg"><img src="assets/card-pipeline-light.svg" width="270" alt="MLOps Pipeline: automated with Airflow and MLflow"></picture></a>
 </p>
 
-## Explore by area
+- **[Hate Speech Classifier](https://github.com/Ahmad-Luqman0/Hate-Speech-Classifier):** a fine-tuned DeBERTa model served through a FastAPI backend and a React web app.
+- **[Transformer + RAG](https://github.com/Ahmad-Luqman0/Transformer-based-Review-Understanding-with-RAG--Enhanced-Explanation-Generation):** an encoder, retriever and decoder for Amazon reviews. It reaches 83.3% sentiment accuracy, and retrieval lowers test perplexity by about 5%.
+- **[MLOps Pipeline](https://github.com/Ahmad-Luqman0/MLOPs-airflow-mlflow-pipeline):** validates data, trains and evaluates a model, then registers or rejects it based on accuracy.
 
-<details open>
-<summary><b>NLP and deep learning</b></summary>
+## More projects
+
+<details>
+<summary><b>Software and dashboards</b></summary>
 <br>
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Hate Speech Classifier](https://github.com/Ahmad-Luqman0/Hate-Speech-Classifier) | Detects hate speech with a fine-tuned DeBERTa model, served through an API and a web app | PyTorch, Transformers, FastAPI, React |
-| [Transformer + RAG](https://github.com/Ahmad-Luqman0/Transformer-based-Review-Understanding-with-RAG--Enhanced-Explanation-Generation) | Encoder, retriever and decoder written from scratch for Amazon reviews. 83.3% sentiment accuracy, and retrieval cut test perplexity by about 5% | PyTorch |
-| [Legal Clause Similarity](https://github.com/Ahmad-Luqman0/Legal-Clause-Similarity-Detection-Using-Deeplearning-Baselines) | Compares BiLSTM and attention-based Siamese networks for spotting similar legal clauses | TensorFlow, scikit-learn |
+| [Stealth Employee Monitoring System](https://github.com/Ahmad-Luqman0/Dashboard_Stealth) | Records activity, sessions, browser URLs and screenshots through a Windows service, classifies time as productive, neutral or wasted, and reports it in a dashboard | Python, PostgreSQL, React, Windows Services |
+| [MyUni Dashboard](https://github.com/Ahmad-Luqman0/MyUni-Dash) ([live](https://my-uni-dash-chi.vercel.app)) | Reports on students, admissions, fees and staff for a university | React, ASP.NET Core, SQL Server |
+| [WorkNest WhatsApp Chatbot](https://github.com/Ahmad-Luqman0/WorkNest-ChatBot) | Takes workspace bookings and complaints over WhatsApp, with an admin dashboard | FastAPI, Supabase |
+| [Hik Access](https://github.com/Ahmad-Luqman0/WorkNest_HikVision_AccessControl) | Manages members and time-limited entry across Hikvision door terminals | JavaScript, C#, SQL |
+| [Movie Booking App](https://github.com/Ahmad-Luqman0/Movie-Booking-TMDB-API) | Offers movie search, trailers and an interactive seat map on mobile | React Native, Express |
 
 </details>
 
 <details>
-<summary><b>Computer vision</b></summary>
+<summary><b>Machine learning and computer vision</b></summary>
 <br>
 
 | Project | What it does | Built with |
 |---|---|---|
 | [Facial Expression Recognition](https://github.com/Ahmad-Luqman0/Face-Emotion-Detectection_Using-CNN-Models) | Classifies eight emotions and predicts valence and arousal from face images | TensorFlow, Keras, VGG16 |
 | [Car Counter](https://github.com/Ahmad-Luqman0/Couting-Cars-After-Passing-a-speicific-line) | Counts cars as they cross a line, such as an entry or exit barrier | YOLOv8, OpenCV, PyQt5 |
-| [Content Moderation Dashboard](https://github.com/Ahmad-Luqman0/Content-Moderation-AI-Dashboard) ([live](https://content-moderation-ai-dashboard.vercel.app)) | Shows flagged video segments and audio transcripts on a timeline | React, TypeScript, FastAPI |
+| [Legal Clause Similarity](https://github.com/Ahmad-Luqman0/Legal-Clause-Similarity-Detection-Using-Deeplearning-Baselines) | Compares BiLSTM and attention-based Siamese networks for spotting similar legal clauses | TensorFlow, scikit-learn |
 
 </details>
 
-<details>
-<summary><b>MLOps</b></summary>
-<br>
+## Skills
 
-| Project | What it does | Built with |
-|---|---|---|
-| [Airflow + MLflow Pipeline](https://github.com/Ahmad-Luqman0/MLOPs-airflow-mlflow-pipeline) | Validates data, trains and evaluates a model, then registers or rejects it based on accuracy | Airflow, MLflow, Python |
+| Area | Tools |
+|---|---|
+| **Machine learning** | Python, PyTorch, TensorFlow, scikit-learn, Pandas, NumPy, OpenCV |
+| **Data and MLOps** | Airflow, MLflow, PostgreSQL, SQL Server, Supabase |
+| **Applications** | FastAPI, React, TypeScript, Node.js |
 
-</details>
+## GitHub activity
 
-<details>
-<summary><b>Dashboards and full-stack apps</b></summary>
-<br>
-
-| Project | What it does | Built with |
-|---|---|---|
-| [MyUni Dashboard](https://github.com/Ahmad-Luqman0/MyUni-Dash) ([live](https://my-uni-dash-chi.vercel.app)) | Student, admission, fee and staff reporting for a university | React, ASP.NET Core, SQL Server |
-| [WorkNest WhatsApp Chatbot](https://github.com/Ahmad-Luqman0/WorkNest-ChatBot) | Takes workspace bookings and complaints over WhatsApp, with an admin dashboard | FastAPI, Supabase |
-| [Hik Access](https://github.com/Ahmad-Luqman0/WorkNest_HikVision_AccessControl) | Manages members and time-limited entry across many Hikvision door terminals | JavaScript, C#, SQL |
-| [Stealth Analytics](https://github.com/Ahmad-Luqman0/Dashboard_Stealth) | Tracks productive time, shifts and app usage for teams | React, Express, PostgreSQL |
-| [Movie Booking App](https://github.com/Ahmad-Luqman0/Movie-Booking-TMDB-API) | Movie search, trailers and an interactive seat map on mobile | React Native, Express |
-
-</details>
-
-## Tools I use
-
-**Machine learning:** Python, PyTorch, TensorFlow, scikit-learn, Pandas, NumPy, OpenCV<br>
-**Pipelines and data:** Airflow, MLflow, PostgreSQL, SQL Server, Supabase<br>
-**Apps:** FastAPI, React, TypeScript, Node.js
-
-## My year on GitHub
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/skyline-still.svg">
-  <img src="assets/skyline.svg" width="100%" alt="3D skyline of my GitHub contributions over the last year">
-</picture>
+<p>
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/skyline-dark-still.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/skyline-light-still.svg"><img src="assets/skyline-light.svg" width="100%" alt="3D skyline of my GitHub contributions over the last year"></picture>
+</p>
