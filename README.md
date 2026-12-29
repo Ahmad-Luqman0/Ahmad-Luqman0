@@ -4,7 +4,7 @@
 
 I'm a data science graduate from FAST-NUCES Islamabad. I work across NLP, computer vision and MLOps, and I build the APIs and dashboards that turn models into usable products.
 
-[LinkedIn](https://linkedin.com/in/ahmad-luqman0) · [Email](mailto:ahmadluqman205@gmail.com) · Islamabad, Pakistan
+**[Portfolio](https://ahmadluqman.vercel.app)** · [LinkedIn](https://linkedin.com/in/ahmad-luqman0) · [Email](mailto:ahmadluqman205@gmail.com) · Islamabad, Pakistan
 
 ## Featured work
 
