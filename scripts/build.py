@@ -282,6 +282,28 @@ def card_pipeline(moving):
     return card("MLOps Pipeline", "Automated with Airflow and MLflow", body)
 
 
+def button(label, icon, primary):
+    """A link button for the README; primary buttons are filled."""
+    width = 58 + len(label) * 9.2
+    fill, ink, edge = (ACCENT, BG, ACCENT) if primary else (BG, TEXT, LINE)
+    icons = {
+        "globe": f'<circle cx="0" cy="0" r="8" fill="none" stroke="{ink}" stroke-width="1.7"/>'
+                 f'<ellipse cx="0" cy="0" rx="3.6" ry="8" fill="none" stroke="{ink}" stroke-width="1.5"/>'
+                 f'<path d="M-8 0H8" stroke="{ink}" stroke-width="1.5"/>',
+        "linkedin": f'<rect x="-8" y="-8" width="16" height="16" rx="3" fill="{ink}"/>'
+                    f'<path d="M-4.6 -1.4V4.8M-4.6 -4.2V-4" stroke="{fill}" stroke-width="2.2" stroke-linecap="round"/>'
+                    f'<path d="M-0.6 4.8V-1.4M-0.6 1.2C-0.6 -0.6 4.8 -2 4.8 1.6V4.8" fill="none" stroke="{fill}" '
+                    f'stroke-width="2" stroke-linecap="round"/>',
+        "mail": f'<rect x="-8.5" y="-6" width="17" height="12" rx="2" fill="none" stroke="{ink}" stroke-width="1.7"/>'
+                f'<path d="M-8 -5L0 1L8 -5" fill="none" stroke="{ink}" stroke-width="1.7"/>',
+    }
+    body = (f'<rect x=".75" y=".75" width="{n(width - 1.5)}" height="42.5" rx="21.25" fill="{fill}" '
+            f'stroke="{edge}" stroke-width="1.5"/><g transform="translate(25 22)">{icons[icon]}</g>'
+            f'<text x="42" y="27.5" font-family="{SANS}" font-size="15.5" font-weight="650" '
+            f'fill="{ink}">{label}</text>')
+    return svg(n(width), 44, label, body, frame=False)
+
+
 def contributions():
     query = ("query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{"
              "totalContributions weeks{contributionDays{contributionCount date weekday}}}}}}")
@@ -343,6 +365,11 @@ if __name__ == "__main__":
         save("banner", banner)
         save("card-fyp", card_fyp)
         save("card-monitoring", card_monitoring)
+        for label, icon, primary in (("Portfolio", "globe", True), ("LinkedIn", "linkedin", False),
+                                     ("Email", "mail", False)):
+            for theme in THEMES:
+                use_theme(theme)
+                (OUT / f"button-{label.lower()}-{theme}.svg").write_text(button(label, icon, primary), encoding="utf-8")
         save("card-classifier", card_classifier)
         save("card-transformer", card_transformer)
         save("card-pipeline", card_pipeline)
